@@ -100,7 +100,7 @@ namespace EndlessHallway.Editor
             EditorApplication.delayCall += () =>
             {
                 if (EditorApplication.isPlayingOrWillChangePlaymode) return;
-                string reportPath = Path.Combine(Application.dataPath, "..", "LookReports", $"iteration_{IterationIndex}", "report.txt");
+                string reportPath = Path.Combine(Application.dataPath, "..", "Reports", "LookReports", $"iteration_{IterationIndex}", "report.txt");
                 if (!File.Exists(reportPath))
                 {
                     ExecuteCaptureAndCompare(IterationIndex);
@@ -124,7 +124,7 @@ namespace EndlessHallway.Editor
                 activeScene = EditorSceneManager.OpenScene(ScenePath, OpenSceneMode.Single);
             }
 
-            string outputDir = Path.Combine(Directory.GetCurrentDirectory(), "LookReports", $"iteration_{iteration}");
+            string outputDir = Path.Combine(Directory.GetCurrentDirectory(), "Reports", "LookReports", $"iteration_{iteration}");
             Directory.CreateDirectory(outputDir);
 
             // Load reference texture
@@ -531,7 +531,7 @@ namespace EndlessHallway.Editor
             sb.AppendLine("### Side-by-Side Captures (Reference Left | Render Right)\n");
             foreach (var s in spots)
             {
-                sb.AppendLine($"- **{s.Name}:** `LookReports/iteration_{iteration}/{s.Name}.png`");
+                sb.AppendLine($"- **{s.Name}:** `Reports/LookReports/iteration_{iteration}/{s.Name}.png`");
             }
 
             File.WriteAllText(Path.Combine(outputDir, "report.md"), sb.ToString());

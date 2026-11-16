@@ -98,14 +98,11 @@ namespace EndlessHallway.Editor
 
             string reportContent = sb.ToString();
 
-            // Write to project root
-            string reportPath = Path.Combine(Directory.GetCurrentDirectory(), "EnvironmentAuditReport.txt");
+            // Write to Reports/Audits
+            string reportsDir = Path.Combine(Directory.GetCurrentDirectory(), "Reports", "Audits");
+            if (!Directory.Exists(reportsDir)) Directory.CreateDirectory(reportsDir);
+            string reportPath = Path.Combine(reportsDir, "EnvironmentAuditReport.txt");
             File.WriteAllText(reportPath, reportContent);
-
-            // Also write inside Assets for easy inspection in Unity Project window
-            string assetsReportPath = Path.Combine(Application.dataPath, "EnvironmentAuditReport.txt");
-            File.WriteAllText(assetsReportPath, reportContent);
-            AssetDatabase.Refresh();
 
             return reportContent;
         }

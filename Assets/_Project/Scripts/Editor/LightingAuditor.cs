@@ -72,12 +72,10 @@ namespace EndlessHallway.Editor
             string reportContent = sb.ToString();
 
             // Save report
-            string reportPath = Path.Combine(Directory.GetCurrentDirectory(), "LightingAuditReport.txt");
+            string reportsDir = Path.Combine(Directory.GetCurrentDirectory(), "Reports", "Lighting");
+            if (!Directory.Exists(reportsDir)) Directory.CreateDirectory(reportsDir);
+            string reportPath = Path.Combine(reportsDir, "LightingAuditReport.txt");
             File.WriteAllText(reportPath, reportContent);
-
-            string assetsReportPath = Path.Combine(Application.dataPath, "LightingAuditReport.txt");
-            File.WriteAllText(assetsReportPath, reportContent);
-            AssetDatabase.Refresh();
 
             return reportContent;
         }
