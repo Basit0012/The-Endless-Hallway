@@ -2005,7 +2005,7 @@ namespace EndlessHallway.Editor
                 var charChild = player.transform.Find("Adventure_Character");
                 if (charChild == null)
                 {
-                    var charPrefab = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Adventure_Character/Prefabs/Man_03.prefab");
+                    var charPrefab = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Characters/Adventure_Character/Prefabs/Man_03.prefab");
                     if (charPrefab != null)
                     {
                         var charInstance = (GameObject)PrefabUtility.InstantiatePrefab(charPrefab, player.transform);

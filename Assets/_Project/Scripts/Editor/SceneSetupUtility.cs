@@ -392,7 +392,7 @@ namespace EndlessHallway.Editor
             elevatorRoot.transform.position = new Vector3(0f, 0f, 0f);
 
             // Instantiate authentic USSR Elevator Entrance Model
-            GameObject ussrAsset = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/old_ussr_elevator_entrance.glb");
+            GameObject ussrAsset = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Models/Elevator/old_ussr_elevator_entrance.glb");
             if (ussrAsset != null)
             {
                 GameObject ussrInstance = (GameObject)PrefabUtility.InstantiatePrefab(ussrAsset);
@@ -545,7 +545,7 @@ namespace EndlessHallway.Editor
             }
 
             // Adventure_Character model attachment
-            var charPrefab = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Adventure_Character/Prefabs/Man_03.prefab");
+            var charPrefab = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Characters/Adventure_Character/Prefabs/Man_03.prefab");
             if (charPrefab != null)
             {
                 var charInstance = (GameObject)PrefabUtility.InstantiatePrefab(charPrefab, playerObj.transform);

@@ -11,14 +11,14 @@
 
 | View | Screenshot |
 |------|-----------|
-| **USSR Elevator Entrance (glTF / URP Lit)** — Authentic vintage Soviet elevator entrance model with extracted 4K PBR textures and URP Lit shaders | ![USSR Elevator Entrance](Docs/Screenshots/ss_25_ussr_elevator_preview.png) |
-| **Corridor Entrance** — Looking down from spawn, ceiling lights, door row visible, Observer entity mid-hallway | ![Corridor Entrance](Docs/Screenshots/ss_01_corridor_entrance.png) |
-| **Far End / Elevator Bay** — Reverse angle looking back at the elevator bay and crossing Observer | ![Elevator End](Docs/Screenshots/ss_03_corridor_elevator.png) |
-| **Low Angle — Horror Atmosphere** — Floor-level shot of the dark corridor with emergency lighting | ![Low Angle](Docs/Screenshots/ss_10_emergency_floor_lights.png) |
-| **Room 210 Door** — Left corridor, hotel room door with worn wood panelling | ![Room 210](Docs/Screenshots/ss_08_room210_door.png) |
-| **Room 214 Door** — Right corridor, opposing room door | ![Room 214](Docs/Screenshots/ss_09_room214_door.png) |
-| **Wall Painting & Cork Noticeboard** — Anomaly-eligible dressing, cryptic message pinboard | ![Wall Painting](Docs/Screenshots/ss_06_wall_painting.png) |
-| **Floor Clue** — Fallen incident report document visible on carpet | ![Floor Clue](Docs/Screenshots/ss_07_floor_clue.png) |
+| **USSR Elevator Entrance (glTF / URP Lit)** — Authentic vintage Soviet elevator entrance model with extracted 4K PBR textures and URP Lit shaders | ![USSR Elevator Entrance](Documentation/Screenshots/ss_25_ussr_elevator_preview.png) |
+| **Corridor Entrance** — Looking down from spawn, ceiling lights, door row visible, Observer entity mid-hallway | ![Corridor Entrance](Documentation/Screenshots/ss_01_corridor_entrance.png) |
+| **Far End / Elevator Bay** — Reverse angle looking back at the elevator bay and crossing Observer | ![Elevator End](Documentation/Screenshots/ss_03_corridor_elevator.png) |
+| **Low Angle — Horror Atmosphere** — Floor-level shot of the dark corridor with emergency lighting | ![Low Angle](Documentation/Screenshots/ss_10_emergency_floor_lights.png) |
+| **Room 210 Door** — Left corridor, hotel room door with worn wood panelling | ![Room 210](Documentation/Screenshots/ss_08_room210_door.png) |
+| **Room 214 Door** — Right corridor, opposing room door | ![Room 214](Documentation/Screenshots/ss_09_room214_door.png) |
+| **Wall Painting & Cork Noticeboard** — Anomaly-eligible dressing, cryptic message pinboard | ![Wall Painting](Documentation/Screenshots/ss_06_wall_painting.png) |
+| **Floor Clue** — Fallen incident report document visible on carpet | ![Floor Clue](Documentation/Screenshots/ss_07_floor_clue.png) |
 
 ---
 
@@ -26,10 +26,10 @@
 
 | View | Screenshot |
 |------|-----------|
-| **Staircase Entrance** — From the corridor, looking up into the dark opening of the attic | ![Stair Entrance](Docs/Screenshots/ss_11_stair_entrance.png) |
-| **Corridor to Attic** — Low angle looking up at the stone chimney gable framed by stair rails | ![Corridor to Attic](Docs/Screenshots/ss_19_corridor_to_attic.png) |
-| **Staircase Full Ascent** — Headroom-cleared 16 steps from upper landing, unobstructed player clearance | ![Staircase Cleared](Docs/Screenshots/ss_22_attic_stairs_cleared.png) |
-| **Staircase From Landing** — Looking down 16 steps from the upper landing, dark bilateral walkways visible | ![Staircase Full](Docs/Screenshots/ss_18_staircase_full.png) |
+| **Staircase Entrance** — From the corridor, looking up into the dark opening of the attic | ![Stair Entrance](Documentation/Screenshots/ss_11_stair_entrance.png) |
+| **Corridor to Attic** — Low angle looking up at the stone chimney gable framed by stair rails | ![Corridor to Attic](Documentation/Screenshots/ss_19_corridor_to_attic.png) |
+| **Staircase Full Ascent** — Headroom-cleared 16 steps from upper landing, unobstructed player clearance | ![Staircase Cleared](Documentation/Screenshots/ss_22_attic_stairs_cleared.png) |
+| **Staircase From Landing** — Looking down 16 steps from the upper landing, dark bilateral walkways visible | ![Staircase Full](Documentation/Screenshots/ss_18_staircase_full.png) |
 
 ---
 
@@ -37,14 +37,14 @@
 
 | View | Screenshot |
 |------|-----------|
-| **Restored Fireplace & Chimney** — View from top of stairs facing the stone firebox and mantel at original Z=31.35m | ![Fireplace Restored](Docs/Screenshots/ss_21_attic_fireplace_restored.png) |
-| **Elevated Attic View** — Full perspective of the 8.8m cathedral ceiling, raised collar ties, and perimeter knee-walls | ![Attic Top View](Docs/Screenshots/ss_23_attic_top_view.png) |
-| **Overhead Attic View** — Bird's eye view of the full attic: central stairs, dual walkways, fireplace at far wall | ![Attic Overhead](Docs/Screenshots/ss_12_attic_overhead.png) |
-| **West Path — Desk & Shelves** — Cluttered study desk, papers, spindle chair, metal shelving against knee-wall | ![Attic West Path](Docs/Screenshots/ss_13_attic_west_path.png) |
-| **East Path — Crate & Rug** — Shipping crate, dark stained rug, near-black corner atmosphere | ![Attic East Path](Docs/Screenshots/ss_14_attic_east_path.png) |
-| **Stone Fireplace Close-Up** — Hollow stone firebox, charred interior, timber mantel | ![Fireplace](Docs/Screenshots/ss_15_fireplace.png) |
-| **Portrait Frames** — Left portrait flanking the chimney, warm rim-light from lantern | ![Portrait Left](Docs/Screenshots/ss_16_portrait_left.png) |
-| **Wide Attic Concept** — Full room: bilateral walkways, railings, fireplace wall far end | ![Attic Wide](Docs/Screenshots/ss_20_attic_wide_concept.png) |
+| **Restored Fireplace & Chimney** — View from top of stairs facing the stone firebox and mantel at original Z=31.35m | ![Fireplace Restored](Documentation/Screenshots/ss_21_attic_fireplace_restored.png) |
+| **Elevated Attic View** — Full perspective of the 8.8m cathedral ceiling, raised collar ties, and perimeter knee-walls | ![Attic Top View](Documentation/Screenshots/ss_23_attic_top_view.png) |
+| **Overhead Attic View** — Bird's eye view of the full attic: central stairs, dual walkways, fireplace at far wall | ![Attic Overhead](Documentation/Screenshots/ss_12_attic_overhead.png) |
+| **West Path — Desk & Shelves** — Cluttered study desk, papers, spindle chair, metal shelving against knee-wall | ![Attic West Path](Documentation/Screenshots/ss_13_attic_west_path.png) |
+| **East Path — Crate & Rug** — Shipping crate, dark stained rug, near-black corner atmosphere | ![Attic East Path](Documentation/Screenshots/ss_14_attic_east_path.png) |
+| **Stone Fireplace Close-Up** — Hollow stone firebox, charred interior, timber mantel | ![Fireplace](Documentation/Screenshots/ss_15_fireplace.png) |
+| **Portrait Frames** — Left portrait flanking the chimney, warm rim-light from lantern | ![Portrait Left](Documentation/Screenshots/ss_16_portrait_left.png) |
+| **Wide Attic Concept** — Full room: bilateral walkways, railings, fireplace wall far end | ![Attic Wide](Documentation/Screenshots/ss_20_attic_wide_concept.png) |
 
 ---
 
@@ -52,8 +52,8 @@
 
 | View | Screenshot |
 |------|-----------|
-| **Lantern & Rafters** — Looking straight up at the hanging 2700K lantern under the elevated 8.8m A-frame apex | ![Lantern Rafters](Docs/Screenshots/ss_17_lantern_rafters.png) |
-| **Headroom & Walkways Overview** — Perspective from landing facing chimney, showing 8.8m cathedral headroom, collar ties, and lateral walkways | ![Headroom Profile](Docs/Screenshots/ss_24_attic_headroom.png) |
+| **Lantern & Rafters** — Looking straight up at the hanging 2700K lantern under the elevated 8.8m A-frame apex | ![Lantern Rafters](Documentation/Screenshots/ss_17_lantern_rafters.png) |
+| **Headroom & Walkways Overview** — Perspective from landing facing chimney, showing 8.8m cathedral headroom, collar ties, and lateral walkways | ![Headroom Profile](Documentation/Screenshots/ss_24_attic_headroom.png) |
 
 ---
 

@@ -11,12 +11,12 @@ namespace EndlessHallway.Editor
     [InitializeOnLoad]
     public static class CharacterAnimationSetupUtility
     {
-        private const string AnimSourceFolder = "Assets/Main-Character-Animation";
+        private const string AnimSourceFolder = "Assets/Animations/Main-Character-Animation";
         private const string OutputAnimFolder = "Assets/_Project/Animations";
         private const string ControllerPath = OutputAnimFolder + "/Adventure_Character_AC.controller";
         private const string MinimalControllerPath = OutputAnimFolder + "/Adventure_Character_Minimal_AC.controller";
-        private const string PrefabPath = "Assets/Adventure_Character/Prefabs/Man_03.prefab";
-        private const string CharacterMeshPath = "Assets/Adventure_Character/Mesh/Man_Mesh.FBX";
+        private const string PrefabPath = "Assets/Characters/Adventure_Character/Prefabs/Man_03.prefab";
+        private const string CharacterMeshPath = "Assets/Characters/Adventure_Character/Mesh/Man_Mesh.FBX";
 
         static CharacterAnimationSetupUtility()
         {
