@@ -132,6 +132,15 @@ namespace EndlessHallway.Player
             }
         }
 
+        private void Start()
+        {
+            var spawnPoint = GameObject.Find("PlayerSpawnPoint_Elevator");
+            if (spawnPoint != null)
+            {
+                Teleport(spawnPoint.transform.position, spawnPoint.transform.rotation);
+            }
+        }
+
         private void Update()
         {
             if (Core.GameManager.Instance != null && Core.GameManager.Instance.CurrentState != Core.GameState.Exploring)
@@ -295,8 +304,13 @@ namespace EndlessHallway.Player
         {
             if (characterController == null) return false;
             float radius = characterController.radius * 0.85f;
-            Vector3 start = transform.position + Vector3.up * (crouchHeight * 0.5f);
-            float checkDistance = standingHeight - (crouchHeight * 0.5f);
+            // The capsule base (feet level) remains anchored at -standingHeight * 0.5f relative to transform
+            Vector3 feet = transform.position - Vector3.up * (standingHeight * 0.5f);
+            // Center of the sphere placed just below the top of the crouched height
+            Vector3 start = feet + Vector3.up * (crouchHeight - radius);
+            float checkDistance = standingHeight - crouchHeight;
+            if (checkDistance <= 0.01f) return false;
+
             return Physics.SphereCast(start, radius, Vector3.up, out _, checkDistance, ~0, QueryTriggerInteraction.Ignore);
         }
 
@@ -371,9 +385,10 @@ namespace EndlessHallway.Player
 
         public void Teleport(Vector3 position, Quaternion rotation)
         {
-            characterController.enabled = false;
+            if (characterController == null) characterController = GetComponent<CharacterController>();
+            if (characterController != null) characterController.enabled = false;
             transform.SetPositionAndRotation(position, rotation);
-            characterController.enabled = true;
+            if (characterController != null) characterController.enabled = true;
         }
     }
 }
