@@ -132,6 +132,15 @@ namespace EndlessHallway.Player
             }
         }
 
+        private void Start()
+        {
+            var spawnPoint = GameObject.Find("PlayerSpawnPoint_Elevator");
+            if (spawnPoint != null)
+            {
+                Teleport(spawnPoint.transform.position, spawnPoint.transform.rotation);
+            }
+        }
+
         private void Update()
         {
             if (Core.GameManager.Instance != null && Core.GameManager.Instance.CurrentState != Core.GameState.Exploring)
@@ -376,9 +385,10 @@ namespace EndlessHallway.Player
 
         public void Teleport(Vector3 position, Quaternion rotation)
         {
-            characterController.enabled = false;
+            if (characterController == null) characterController = GetComponent<CharacterController>();
+            if (characterController != null) characterController.enabled = false;
             transform.SetPositionAndRotation(position, rotation);
-            characterController.enabled = true;
+            if (characterController != null) characterController.enabled = true;
         }
     }
 }

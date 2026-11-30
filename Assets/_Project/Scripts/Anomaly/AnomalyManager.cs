@@ -212,7 +212,7 @@ namespace EndlessHallway.Anomaly
             }
         }
 
-        private LoopConfigSO GetConfigForLoop(int loopIndex)
+        public LoopConfigSO GetConfigForLoop(int loopIndex)
         {
             foreach (var cfg in loopConfigs)
             {

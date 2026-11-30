@@ -1,7 +1,7 @@
 ================================================================================
               THE ENDLESS HALLWAY — LIGHTING AUDIT REPORT                       
 ================================================================================
-Generated: 2026-11-16 13:39:28
+Generated: 2026-11-30 23:58:46
 Scene: Assets/_Project/Scenes/Main.unity
 ================================================================================
 
@@ -82,7 +82,7 @@ Total Volume Components in Scene: 1
   Priority: 1
   Weight: 1.00
   Profile: VolumeProfile_Normal (Assets/_Project/Settings/Volumes/VolumeProfile_Normal.asset)
-  Profile Components (6):
+  Profile Components (3):
     * LensDistortion (active: True)
         - Intensity: -0.08
         - X Multiplier: 1.00
@@ -100,16 +100,6 @@ Total Volume Components in Scene: 1
         - Saturation: -8.0
         - Color Filter: #F7F5E6
         - Hue Shift: 0.0
-    * FilmGrain (active: True)
-        - Type: Medium1
-        - Intensity: 0.25
-        - Response: 0.80
-    * Bloom (active: True)
-        - Threshold: 0.90
-        - Intensity: 0.45
-        - Scatter: 0.70
-        - Tint: #FFFFFF
-    * SplitToning (active: True)
 
 --------------------------------------------------------------------------------
 7. SHADOW ATLAS ANALYSIS & ZERO-WARNING ROADMAP

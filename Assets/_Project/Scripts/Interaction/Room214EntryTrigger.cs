@@ -21,9 +21,9 @@ namespace EndlessHallway.Interaction
             // Check if player entered
             if (other.CompareTag("Player") || other.GetComponent<PlayerController>() != null || other.GetComponentInParent<PlayerController>() != null)
             {
-                // Verify if we are on the final loop (Loop 7 or loop >= 7)
+                // Verify if we are on the final loop
                 int currentLoop = LoopManager.Instance != null ? LoopManager.Instance.CurrentLoop : 0;
-                if (currentLoop >= 7)
+                if (currentLoop >= LoopManager.ENDING_LOOP_INDEX)
                 {
                     triggered = true;
                     Debug.Log("[Room214EntryTrigger] Player entered Room 214 in final loop! Triggering Acceptance Ending.");

@@ -99,7 +99,7 @@ namespace EndlessHallway.Interaction
             yield return StartCoroutine(AnimateDoors(false));
 
             // Check if final loop choice made (Erosion Ending: player returned to elevator)
-            if (LoopManager.Instance != null && LoopManager.Instance.CurrentLoop >= 7)
+            if (LoopManager.Instance != null && LoopManager.Instance.CurrentLoop >= LoopManager.ENDING_LOOP_INDEX)
             {
                 if (Entity.ObserverController.Instance != null)
                 {
@@ -131,10 +131,10 @@ namespace EndlessHallway.Interaction
                 yield return new WaitForSecondsRealtime(0.8f);
             }
 
-            // 4. Advance Loop & Reset Scene
+            // 4. Resolve Choice (Rule A: Anomaly present -> advance, else reset to 0)
             if (LoopManager.Instance != null)
             {
-                LoopManager.Instance.AdvanceLoop();
+                LoopManager.Instance.ResolveChoice(ChoiceType.ReturnToElevator);
             }
 
             // Reposition player to spawn point inside or outside elevator if desired
